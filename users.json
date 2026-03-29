@@ -1,0 +1,161 @@
+[
+    {
+        "name": "Shaik Sadiqur Rahman",
+        "email": "ssr@gmail.com",
+        "password": "3d08aec07fb529036d462785085252c4$37f3ef7c40cb43a4c7f902c9532557f646865303ad7a36e92283add0cd26a6e1",
+        "phone": "+917658921707",
+        "gender": "male",
+        "vehicle_model": "",
+        "plate_number": "",
+        "birthday": "",
+        "failed_attempts": 0,
+        "locked_until": null,
+        "login_history": [
+            "2026-03-29 21:26:32",
+            "2026-03-29 21:26:18",
+            "2026-03-29 20:59:43",
+            "2026-03-28 11:57:14",
+            "2026-03-28 11:54:28",
+            "2026-03-25 23:14:26",
+            "2026-03-25 23:13:57",
+            "2026-03-25 23:13:40",
+            "2026-03-25 23:13:14",
+            "2026-03-25 23:01:44"
+        ],
+        "work_sessions": [
+            {
+                "date": "2026-03-26",
+                "clock_in": "11:57",
+                "clock_out": "11:59",
+                "type": "office"
+            },
+            {
+                "date": "2026-03-23",
+                "clock_in": "19:11",
+                "clock_out": "19:11",
+                "type": "office"
+            },
+            {
+                "date": "2026-03-22",
+                "clock_in": "14:40",
+                "clock_out": "14:41",
+                "type": "office"
+            }
+        ],
+        "leave_requests": [],
+        "leaves": {
+            "total": 20,
+            "used": 0,
+            "wfh_used": 0
+        },
+        "project": {
+            "name": "Unassigned",
+            "role": "Employee"
+        },
+        "seat": {
+            "floor": 1,
+            "desk": "TBD",
+            "zone": "General"
+        },
+        "photo_path": "registered_faces/ssr_gmail_com.jpg"
+    },
+    {
+        "name": "kavya",
+        "email": "kavya123@gmail.com",
+        "password": "6cadf9c53fadf0406830890037e29203$632e3828b844e15cbefb60b6bd7bf26b3323fabb084f4f0fad74346d3299fc86",
+        "phone": "7658921707",
+        "gender": "female",
+        "vehicle_model": "",
+        "plate_number": "",
+        "birthday": "2004-05-22",
+        "failed_attempts": 0,
+        "locked_until": null,
+        "login_history": [
+            "2026-03-26 11:37:09",
+            "2026-03-26 11:36:28"
+        ],
+        "work_sessions": [],
+        "leave_requests": [],
+        "leaves": {
+            "total": 20,
+            "used": 0,
+            "wfh_used": 0
+        },
+        "project": {
+            "name": "Unassigned",
+            "role": "Employee"
+        },
+        "seat": {
+            "floor": 1,
+            "desk": "TBD",
+            "zone": "General"
+        },
+        "photo_path": "registered_faces/kavya123_gmail_com.jpg"
+    },
+    {
+        "name": "Abhinav",
+        "email": "abhinavthalari@gmail.com",
+        "password": "0f69079d0199db5876e416896cf32e05$0148066233bedfb136ef7a27b51aaba4425e079a6510862c81e3c2918acf1465",
+        "phone": "7658921707",
+        "gender": "male",
+        "vehicle_model": "",
+        "plate_number": "",
+        "birthday": "1999-02-22",
+        "failed_attempts": 0,
+        "locked_until": null,
+        "login_history": [
+            "2026-03-26 11:45:12",
+            "2026-03-26 11:44:54"
+        ],
+        "work_sessions": [],
+        "leave_requests": [],
+        "leaves": {
+            "total": 20,
+            "used": 0,
+            "wfh_used": 0
+        },
+        "project": {
+            "name": "Unassigned",
+            "role": "Employee"
+        },
+        "seat": {
+            "floor": 1,
+            "desk": "TBD",
+            "zone": "General"
+        },
+        "photo_path": "registered_faces/abhinavthalari_gmail_com.jpg"
+    },
+    {
+        "name": "arshad",
+        "email": "arshad@gmail.com",
+        "password": "758b7cfede1214776d9944d14cc36cf5$7f1fc0956b0f2fe9e4e0003e9f03ae248788474b7ac4171fc4dd7033d14a9511",
+        "phone": "9052982565",
+        "gender": "male",
+        "vehicle_model": "",
+        "plate_number": "",
+        "birthday": "2004-11-16",
+        "failed_attempts": 0,
+        "locked_until": null,
+        "login_history": [
+            "2026-03-26 11:56:11",
+            "2026-03-26 11:55:07"
+        ],
+        "work_sessions": [],
+        "leave_requests": [],
+        "leaves": {
+            "total": 20,
+            "used": 0,
+            "wfh_used": 0
+        },
+        "project": {
+            "name": "Unassigned",
+            "role": "Employee"
+        },
+        "seat": {
+            "floor": 1,
+            "desk": "TBD",
+            "zone": "General"
+        },
+        "photo_path": "registered_faces/arshad_gmail_com.jpg"
+    }
+]

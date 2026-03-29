@@ -1,0 +1,17 @@
+Starting Reproduction Script...
+Loading DB...
+Found 2 users.
+
+Testing Decryption and Comparison...
+Processing user: jtjtrt
+  - CRASH processing jtjtrt: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+Traceback (most recent call last):
+  File "C:\Users\sumanth\Downloads\AI\AI\AI\SecureFaceRecognition\reproduce_500.py", line 40, in <module>
+    print(f"  - Encrypted length: {len(encrypted_encoding) if encrypted_encoding else 0}")
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+Processing user: asd
+  - CRASH processing asd: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+Traceback (most recent call last):
+  File "C:\Users\sumanth\Downloads\AI\AI\AI\SecureFaceRecognition\reproduce_500.py", line 40, in <module>
+    print(f"  - Encrypted length: {len(encrypted_encoding) if encrypted_encoding else 0}")
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()

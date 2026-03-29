@@ -1,0 +1,31 @@
+# detailed_run_steps.txt
+
+Follow these steps to run the Secure Face Recognition System:
+
+STEP 1: INSTALL ESSENTIAL TOOLS
+------------------------------------------------------
+Good news! This project now uses OpenCV and does NOT require complex C++ build tools like CMake or Visual Studio.
+Just ensure you have Python installed. The rest will be handled automatically.
+
+STEP 2: RUN THE PROJECT (THE EASY WAY)
+--------------------------------------
+1. Open File Explorer.
+2. Go to: c:\Users\kruth\Downloads\AI\SecureFaceRecognition
+3. Double-click the file named "run_app.bat".
+   * This script will automatically install everything and start the app.
+
+STEP 3: RUN MANUALLY (COMMAND LINE)
+-----------------------------------
+If you prefer using the terminal (PowerShell or CMD):
+
+1. Open PowerShell or Command Prompt.
+2. Copy and paste the following commands one by one:
+
+   cd c:\Users\kruth\Downloads\AI\SecureFaceRecognition
+   pip install -r requirements.txt
+   python main.py
+
+------------------------------------------------------
+TROUBLESHOOTING:
+- If you see "cmake not found", reinstall CMake and ensure you added it to PATH.
+- If "pip install" fails on "dlib", ensure Visual Studio Build Tools C++ workload is installed.
